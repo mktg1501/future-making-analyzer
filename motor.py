@@ -31,7 +31,7 @@ logger = logging.getLogger(__name__)
 PAPER_TITLE = "Futures in the Making: How Consumers Respond to Future-Oriented Interventions"
 PAPER_URL = "URL coming soon"  # Replace with the real DOI or link
 
-MODEL_NAME = "gpt-4o-mini"
+MODEL_NAME = "gpt-6-luna"
 DOC_MAX_WORKERS = 5
 MAX_RETRIES = 3
 MAX_COMMENTS = int(os.environ.get("MAX_COMENTARIOS", "300"))
