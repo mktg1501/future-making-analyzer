@@ -1100,8 +1100,7 @@ def _call_model(system_prompt: str, user_message: str) -> str:
                         {"role": "user", "content": user_message},
                     ],
                     response_format={"type": "json_object"},
-                    temperature=0,
-                )
+        )
             return response.choices[0].message.content or ""
         except (openai.RateLimitError, openai.APITimeoutError,
                 openai.APIConnectionError, openai.InternalServerError) as e:
